@@ -1,37 +1,29 @@
-let count = 0;
 
-const countDisplay = document.getElementById("count");
-const increaseBtn = document.getElementById("increase");
-const decreaseBtn = document.getElementById("decrease");
-const resetBtn = document.getElementById("reset");
+    let count = 0;
 
-increaseBtn.addEventListener("click" ,
-    function() {
+    const countDisplay = document.getElementById("count");
+    const decreaseBtn = document.getElementById("decrease");
+    const increaseBtn = document.getElementById("increase");
+    const resetBtn = document.getElementById("reset");
+
+    increaseBtn.addEventListener("click", function () {
         count++;
-        countDisplay.style.color = "green";
+        countDisplay.style.color = "#00ffff"; // cyan glow
         updateCounter();
-    }
-);
+    });
 
-decreaseBtn.addEventListener("click" ,
-    function() {
-        if(count > 0) {
-            count--;
-            countDisplay.style.color = "red"
-            updateCounter();
-        }
-    }
-);
+    decreaseBtn.addEventListener("click", function () {
+        count--;
+        countDisplay.style.color = "#ff7e5f"; // orange gradient tone
+        updateCounter();
+    });
 
-resetBtn.addEventListener("click" ,
-    function() {
+    resetBtn.addEventListener("click", function () {
         count = 0;
-        countDisplay.style.color = "yellow"
+        countDisplay.style.color = "#ffffff"; // clean white
         updateCounter();
+    });
+
+    function updateCounter() {
+        countDisplay.textContent = count;
     }
-);
-
-function updateCounter() {
-countDisplay.textContent = count;
-
-}

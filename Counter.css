@@ -1,35 +1,81 @@
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    margin-top: 100px;
+/* 🌌 Background */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: white;
 }
-h1{
-    font-size: 30px;
-    font-family: cursive;
+
+/* 🟦 Card Container */
+.container {
+    background: #1e2a3a;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* 💡 Title Glow Box */
+h1 {
+    color: #00ffff;
+    border: 2px solid #00ffff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #00ffff;
+    margin-bottom: 20px;
+}
+
+/* 🔢 Counter */
+#count {
+    font-size: 60px;
+    color: #e6e6e6;
+    margin: 20px 0;
+}
+
+/* 🔘 Common Button Style */
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* ➕ Increase Button */
+#increase {
+    background: #d9d9d9;
     color: black;
 }
 
-.container{
-    border: 3px solid black;
-    padding: 30px;
-    width: 300px;
-    margin: auto;
-    border-radius: 10px;
-     background-color: palevioletred;
+/* ➖ Decrease Button */
+#decrease {
+    background: linear-gradient(90deg, #1cb5e0, #ff7e5f);
+    color: white;
 }
-button{
-    padding: 10px 15px;
-    margin: 10px;
-    cursor: pointer;
-    border: 2px solid black;
-    border-radius: 10px;
-    font-size: 20px;
-    font-family: cursive;
+
+/* 🔄 Reset Button */
+#reset {
+    background: linear-gradient(90deg, #a044ff, #6a00f4);
+    color: white;
 }
- 
+
+/* ✨ Hover Effect */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
 #count {
-    font-size: 60px;
-    color: black;
-    font-family: cursive;
-   ;
+    transition: all 0.3s ease;
 }
