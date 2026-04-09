@@ -32,7 +32,7 @@ I built a simple counter app using HTML, CSS, and JavaScript.
 
 ---
 
-### 💡 Alternative तरीका
+### 💡 Alternative option
 
 * Right click on `Counter.html`
 * Click **Open with → Chrome / Edge**
